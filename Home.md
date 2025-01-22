@@ -5,8 +5,13 @@ Here is my text.
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+![image_1725498508851](https://github.com/user-attachments/assets/f77073c1-d44f-49c2-af6a-ba42e677fed1)
+
+
 ## Heading 2
 
 ### Heading 3
 
 Welcome to the Technical-Writer-Portfolio wiki!
+
+[candice_zamora@yahoo.com](mailto:candice_zamora@yahoo.com)
