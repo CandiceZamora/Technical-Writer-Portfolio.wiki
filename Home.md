@@ -24,7 +24,7 @@ Welcome to the Technical-Writer-Portfolio wiki!
 
 <div align="left">
              <a href="https://www.youtube.com/watch?v=p_RrVKqh0xY">
-                         <img src="https://img.youtube.com/vi/p_RrVKqh0xY/o.jpg"style="width:100%;">
+                         <img src="https://img.youtube.com/vi/p_RrVKqh0xY/0.jpg"style="width:100%;">
              </a>
 </div>
 
